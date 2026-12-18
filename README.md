@@ -377,6 +377,11 @@ Tools for preserving software environments and legacy systems.
   - **Open Source:** Yes
   - **Platform:** Linux / macOS / Windows
 
+* **[Capsulith](https://github.com/nazeeh111/Capsulith)** - Runs preserved ARM64 functions and their initialized state in Node or a browser.
+  - **Type:** Library / Browser studio
+  - **Open Source:** Yes (GPL-2.0)
+  - **Platform:** Node.js / Browser
+
 ## Audio-Visual & Media Preservation
 
 Tools for preserving and analyzing audiovisual materials.
