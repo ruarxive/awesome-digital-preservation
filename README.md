@@ -401,6 +401,10 @@ Tools for preserving and analyzing audiovisual materials.
   - **Type:** GUI
   - **Open Source:** Yes
   - **Platform:** Linux / macOS / Windows
+* **[BitMatch](https://github.com/BitmatchApp/Bitmatch)** - Helps audiovisual archivists copy camera originals to multiple drives and verify each copy with SHA-256.
+  - **Type:** GUI
+  - **Open Source:** Yes (MIT)
+  - **Platform:** macOS / iOS and iPadOS (TestFlight alpha)
 
 ## Digital Forensics & Ingest
 
