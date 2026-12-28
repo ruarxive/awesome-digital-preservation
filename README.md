@@ -200,6 +200,7 @@ Tools for collecting content from social platforms.
 
 ### Twitter
 * **[twarc](https://github.com/DocNow/twarc)** - Command-line tool and Python library for archiving Twitter JSON.
+* **[twtData Archive Viewer](https://twtdata.com/talk-to-your-archive/)** - Upload the official X/Twitter archive ZIP to search tweets, likes and DMs and export them as CSV (paid, 3-day free trial).
   - **Type:** CLI
   - **Open Source:** Yes
   - **Platform:** Linux / macOS / Windows
